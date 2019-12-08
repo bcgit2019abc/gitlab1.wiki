@@ -1,0 +1,15 @@
+This is the installation page of GitHub
+
+# Getting Started
+
+Here is how to get started For alternative methods go [[here|Installation#alternative-methods]].
+
+# Contribute
+
+FOr contribution see the [[Contributions]] guide.
+
+# Alternative methods
+
+Here is the list of alternative installation methods.
+
+1. Instatll using [git clone](https://git-scm.com/docs/git-clone).
