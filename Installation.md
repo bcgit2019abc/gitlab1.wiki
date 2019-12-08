@@ -4,7 +4,7 @@ This is the installation page of GitHub
 
 Here is how to get started For alternative methods go [[here|Installation#alternative-methods]].
 
-# Contribute
+# Contribute v1
 
 FOr contribution see the [[Contributions]] guide.
 
