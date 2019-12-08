@@ -1,10 +1,10 @@
 This is the installation page of GitHub
 
-# Getting Started v1
+# Getting Started
 
 Here is how to get started For alternative methods go [[here|Installation#alternative-methods]].
 
-# Contribute v1
+# Contribute
 
 FOr contribution see the [[Contributions]] guide.
 
