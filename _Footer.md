@@ -1,1 +1,1 @@
-[packtpub.com](https://www.packtpub.com) - [GitHub-essentials](https//GitHub.com/axilleas/GitHub-essentials/)
+[packtpub.com](https://www.packtpub.com) - [GitHub-essentials](https://GitHub.com/axilleas/GitHub-essentials/)
